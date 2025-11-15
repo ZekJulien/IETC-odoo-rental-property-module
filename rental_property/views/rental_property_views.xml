@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="view_product_template_form_rental_property" model="ir.ui.view">
+            <field name="name">product.template.form.rental.property</field>
+            <field name="model">product.template</field>
+            <field name="inherit_id" ref="product.product_template_form_view"/>
+            <field name="arch" type="xml">
+                <notebook position="inside">
+                    <page string="Rental Property" name="rental_property">
+                        <group string="Property Details">
+                            <field name="guest_capacity"/>
+                            <field name="number_of_beds"/>
+                            <field name="number_of_bedrooms"/>
+                            <field name="number_of_bathrooms"/>
+                        </group>
+                        <group string="Address">
+                            <field name="street"/>
+                            <field name="street_number"/>
+                            <field name="city"/>
+                            <field name="postal_code"/>
+                        </group>
+                        <group string="Equipments">
+                            <field name="ac"/>
+                            <field name="terrace"/>
+                            <field name="garden"/>
+                            <field name="swimming_pool"/>
+                            <field name="jacuzzi"/>
+                            <field name="ev_charging_station"/>
+                            <field name="indoor_fire_place"/>
+                            <field name="outdoor_fire_place"/>
+                            <field name="workspace"/>
+                            <field name="fitness_room"/>
+                        </group>
+                        <group string="Accessibility">
+                            <field name="toilet_grab_rails"/>
+                            <field name="shower_grab_rails"/>
+                            <field name="shower_without_step"/>
+                            <field name="shower_chair"/>
+                            <field name="bedroom_without_step"/>
+                            <field name="large_doorways"/>
+                            <field name="wheelchair_accessible"/>
+                        </group>
+                    </page>
+                </notebook>
+            </field>
+        </record>
+    </data>
+</odoo> 
